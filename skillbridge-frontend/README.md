@@ -28,8 +28,8 @@ To run this prototype on your local machine:
 
 Clone the repository:
 
-git clone https://github.com/enan-ahnaf/skillz-frontend.git
-cd skillz-frontend
+git clone https://github.com/enan-ahnaf/Aethermind-2026-Hackathon.git
+cd Aethermind-2026-Hackathon
 
 
 Install dependencies:
