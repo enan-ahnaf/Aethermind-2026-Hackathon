@@ -1,16 +1,71 @@
-# React + Vite
+Skillz
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Skillz is a peer-to-peer campus micro-mentoring platform that connects university students with verified mentors for focused, 20-minute problem-solving sessions. Developed for the Aethermind 2026 Hackathon, this repository houses the Round 1 static frontend prototype, showcasing the core user experience, mentor discovery marketplace and token-based session workflow.
 
-Currently, two official plugins are available:
+Key Features (Round 1 Prototype)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Mentor Discovery & Filtering: Search and filter verified peer mentors across multiple academic and creative disciplines including programming, advanced math, digital art, music theory university assignments and more.
 
-## React Compiler
+Comprehensive Mentor Profiles: Interactive profile modals showcasing mentor credentials, completed session metrics, 20-minute token rates, real-time availability and student reviews.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Demo Booking Workflow: Built-in interactive scheduling modal allowing students and university coordinators to book live platform walkthroughs.
 
-## Expanding the ESLint configuration
+Responsive Bento UI: Minimalist, high-contrast interface designed for seamless navigation across desktop and mobile viewports.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Tech Stack
+
+Framework: React (Vite)
+
+Styling: Tailwind CSS
+
+Icons: Lucide React
+
+Deployment: Vercel
+
+Running Locally
+
+To run this prototype on your local machine:
+
+Clone the repository:
+
+git clone https://github.com/enan-ahnaf/skillz-frontend.git
+cd skillz-frontend
+
+
+Install dependencies:
+
+npm install
+
+
+Start the development server:
+
+npm run dev
+
+
+AI Usage Disclosure
+
+In accordance with the Aethermind 2026 Hackathon guidelines, generative AI (Google Gemini) was utilized during development to assist with UI prototyping, copywriting and frontend code generation.
+
+License
+
+MIT License
+
+Copyright (c) 2026 Skillz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
