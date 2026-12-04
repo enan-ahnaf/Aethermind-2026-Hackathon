@@ -1,8 +1,9 @@
-Skillz
+**Skillz**
 
-Skillz is a peer-to-peer campus micro-mentoring platform that connects university students with verified mentors for focused, 20-minute problem-solving sessions. Developed for the Aethermind 2026 Hackathon, this repository houses the Round 1 static frontend prototype, showcasing the core user experience, mentor discovery marketplace and token-based session workflow.
+**Skillz** is a peer-to-peer campus micro-mentoring platform that connects university students with verified mentors for focused, 20-minute problem-solving sessions. Developed for the Aethermind 2026 Hackathon, this repository houses the Round 1 static frontend prototype, showcasing the core user experience, mentor discovery marketplace and token-based session workflow.
 
-Key Features (Round 1 Prototype)
+
+**Key Features**
 
 Mentor Discovery & Filtering: Search and filter verified peer mentors across multiple academic and creative disciplines including programming, advanced math, digital art, music theory university assignments and more.
 
@@ -10,9 +11,10 @@ Comprehensive Mentor Profiles: Interactive profile modals showcasing mentor cred
 
 Demo Booking Workflow: Built-in interactive scheduling modal allowing students and university coordinators to book live platform walkthroughs.
 
-Responsive Bento UI: Minimalist, high-contrast interface designed for seamless navigation across desktop and mobile viewports.
+Responsive UI: Minimalist, high-contrast interface designed for seamless navigation across desktop and mobile viewports.
 
-Tech Stack
+
+**Tech Stack**
 
 Framework: React (Vite)
 
@@ -42,11 +44,12 @@ Start the development server:
 npm run dev
 
 
-AI Usage Disclosure
+**AI Usage Disclosure**
 
 In accordance with the Aethermind 2026 Hackathon guidelines, generative AI (Google Gemini) was utilized during development to assist with UI prototyping, copywriting and frontend code generation.
 
-License
+
+**License**
 
 MIT License
 
